@@ -1,0 +1,3 @@
+**PAROSLEAKS:** At ParosLeaks, we try to constantly upload secret, or hidden aspects of MineLand metaverse, to allow for players to have a better understanding of the plugins. Any facts listed here are either proposals, (NOT CONFIRMED tag) or fact checked by multiple plugin masters, and experienced developers.
+
+In addition, anything with the tag "MOD SECRETS" reveal backend parts of MineLand. Please read "Fair Use Notes," as any documents listed here are protected by fair use.
