@@ -70,7 +70,7 @@ command /ban [<text>] [<text>] [<text>]:
                     if {r} contains "-s":
                         set {silent} to "true"
                         replace all "-s" with "" in {_r}
-#                       Your ban code would go here. I'm not coding an easy thing for you :)
+                        (IGNORE) Your ban code would go here. I'm not coding an easy thing for you :)
                 else:
                     send "reason.not.exist" to player
             else:
