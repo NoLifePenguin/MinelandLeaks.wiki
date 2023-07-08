@@ -55,6 +55,7 @@ For reason recognition, we can consider adding a **-s** with this code:
 ```
 This code would be after we set {_r}
 
+```yaml
 command /ban [<text>] [<text>] [<text>]:
     trigger:
         if {joined::%{uuid::%arg-1%}%} is "true":
@@ -79,3 +80,4 @@ command /ban [<text>] [<text>] [<text>]:
             send "user.not.exist" to player
 ```
 In this code, we are seeing if the command has a third argument, or the reason, and if so we check if it contains "-s" and is setting {silent}, which would cancel the broadcast to "true". I am not actually going to recode their ban system, this is just how it works
+# HOW_IT_WORKS
