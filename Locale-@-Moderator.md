@@ -36,10 +36,11 @@ Vanish Actionbar:
 `&5✦ &6&lYou're in vanish&5 ✦`
 
 Gui /vanish item:
-`&aInvisible
+```&aInvisible
 
 &7Click to turn on
-&7the vanish mode.`
+&7the vanish mode.
+```
 
 Multiverse core (/mv) help:
 ```&2MultiWorld &8» &fHelp:
@@ -60,10 +61,11 @@ Multiverse core (/mv) help:
 Megakick message
 **`TL;DR`** Only Administrators and few players know about megakicking; 
 MegaKicking packetfloods(1) a player, causing them to crash. 
-MegaKicking floods the player with vulgarity, and something that sounds like a 6th graders' diary after they get in a fight 
+MegaKicking floods the player with vulgarity, and something that sounds like a year 6 when they get angry
 
 **Warning** Major vulgarity
-||Megakick screen: ``` &4You motherfucker, come on you little ass…
+Megakick screen: 
+```&4You motherfucker, come on you little ass…
  &4fuck with me, eh? You fucking little asshole,
  &4dickhead cocksucker…You fuckin' come on,
  &4come fuck with me! I'll get your ass, you jerk!
@@ -73,7 +75,7 @@ MegaKicking floods the player with vulgarity, and something that sounds like a 6
  &4shitface turdball! Come on, you scum sucker,
  &4you fucking with me? Come on, you asshole!!!
 ```
-(Poetry at it's finest)||
+(Poetry at it's finest)
 
 Reports locale:
 `&2Reports &8» &f&6%size%&f unanswered reports total - &6/reports`
@@ -123,7 +125,8 @@ When user has a punishment:
 ```
 
 CPS Test message:
-```&2System &8» &fClicks per second of {player} &f(&7avg&8/&7min&8/&7max&8/&7acr&f)&f:
+```
+&2System &8» &fClicks per second of {player} &f(&7avg&8/&7min&8/&7max&8/&7acr&f)&f:
 &8     • &75s&f: &6{5savg}&8/&6{5smin}&8/&6{5smax}&8/&6{5sacr}&f% &7Avg. ping&f: &6{5sping}
 &8     • &710s&f: &6{10savg}&8/&6{10smin}&8/&6{10smax}&8/&6{10sacr}&f% &7Avg. ping&f: &6{10sping}
 &8     • &730s&f: &6{30savg}&8/&6{30smin}&8/&6{30smax}&8/&6{30sacr}&f% &7Avg. ping&f: &6{30sping}
