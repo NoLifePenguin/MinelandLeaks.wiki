@@ -24,7 +24,8 @@ Banscreen:
 &fRules: &6mineland.net/pages/rules
 &f &f
 &fIn case of incorrect blocking, you can appeal on our
-&fforum in the &6«In-Game ban appeals»&f section.```
+&fforum in the &6«In-Game ban appeals»&f section.
+```
 Atlas: %cause% = Reason | %time% = duration left
 
 Old Ban:
@@ -52,7 +53,8 @@ Multiverse core (/mv) help:
 &6 /mv removebuilderall [nick] &f - remove the Builder from all worlds.
 &6 /mv info <world> &f - see information about the world.
 &6 /mv setspawn <world> &f - set spawn.
-&6 /spawn [world name] &f - teleport into the world.```
+&6 /spawn [world name] &f - teleport into the world.
+```
 
 
 Megakick message
@@ -69,7 +71,8 @@ MegaKicking floods the player with vulgarity, and something that sounds like a 6
  &4Fuck all of you and your family!
  &4Come on, you cocksucker, slime bucket,
  &4shitface turdball! Come on, you scum sucker,
- &4you fucking with me? Come on, you asshole!!!```
+ &4you fucking with me? Come on, you asshole!!!
+```
 (Poetry at it's finest)||
 
 Reports locale:
@@ -97,7 +100,8 @@ PlayerInfo response:
 &8 • &fAutologin:&7 {autologin}
 &8 • &fPremium:&7 {license}
 &8 • &fClient version:&7 {version}
-&8 • &fLast server:&6 {lastserver}```
+&8 • &fLast server:&6 {lastserver}
+```
 
 When user has a punishment:
 ```&8 • &9&lPunishment:
@@ -107,20 +111,23 @@ When user has a punishment:
 &8 • &fWhen punished:&7 {whenpunished}
 &8 • &fTime left:&7 {timeleft}
 &8 • &fPunished for:&6 {punishedon}
-&f  &f```
+&f  &f
+```
 
 /who version of `/playerinfo` punishment
 ```&f%punishment%&7:
 &fType: &7%type%
 &fPunished in: &7%punished_when%
 &fTime left: &7%punished_left
-&fPunished for: &7%punished_for%```
+&fPunished for: &7%punished_for%
+```
 
 CPS Test message:
 ```&2System &8» &fClicks per second of {player} &f(&7avg&8/&7min&8/&7max&8/&7acr&f)&f:
 &8     • &75s&f: &6{5savg}&8/&6{5smin}&8/&6{5smax}&8/&6{5sacr}&f% &7Avg. ping&f: &6{5sping}
 &8     • &710s&f: &6{10savg}&8/&6{10smin}&8/&6{10smax}&8/&6{10sacr}&f% &7Avg. ping&f: &6{10sping}
-&8     • &730s&f: &6{30savg}&8/&6{30smin}&8/&6{30smax}&8/&6{30sacr}&f% &7Avg. ping&f: &6{30sping}```
+&8     • &730s&f: &6{30savg}&8/&6{30smin}&8/&6{30smax}&8/&6{30sacr}&f% &7Avg. ping&f: &6{30sping}
+```
 Atlas: avg = Average cps | min = Minimum cps | max = maximum cps | acr = Hit Accuracy Rate
 
 
